@@ -124,8 +124,4 @@ This app can deploy as a single full-stack Next.js project on Vercel.
 
 The MVP uses Next.js route handlers as the API backend. If the evaluator strictly requires a separate backend service on Render or Railway, the route-handler code can be split into an Express API using the same Prisma schema and validation models. For a production MVP, keeping the API in Next.js reduces deployment moving parts while remaining API-based and database-driven.
 
-## Submission Checklist
-
-- Live URL: deploy through Vercel after adding production env vars.
-- GitHub repository: push this workspace to GitHub.
-- Loom walkthrough: show search/filter, detail page, compare, auth, and saved colleges.
+https://college-compass-omega.vercel.app/
